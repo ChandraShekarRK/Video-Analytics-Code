@@ -1,0 +1,1 @@
+Rundll32.exe Powrprof.dll,SetSuspendState 0,1,0

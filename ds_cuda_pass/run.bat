@@ -1,0 +1,1 @@
+python track.py --device 0 --yolo_weights yolov5s.pt --classes 0  --source "rtsp://admin:SecureHill@36@192.168.100.36:554/2" --show-vid
